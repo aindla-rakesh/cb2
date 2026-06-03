@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: cb2
+
+server:
+  port: 8014
